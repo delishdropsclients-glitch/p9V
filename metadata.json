@@ -1,0 +1,5 @@
+{
+  "name": "Pièces 9V",
+  "description": "A modern sales platform for motorcycle accessories, clothing, and tech gear with AI-powered visual search.",
+  "requestFramePermissions": ["camera"]
+}
