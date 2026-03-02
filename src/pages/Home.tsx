@@ -25,23 +25,7 @@ export default function Home() {
   );
 
   return (
-    <div className="px-6 pt-12 pb-8">
-      <header className="flex justify-between items-center mb-8">
-        <Logo size={28} />
-        <div className="flex gap-3">
-          <button onClick={() => setIsSearchOpen(!isSearchOpen)} className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center transition-colors hover:bg-white/10">
-            {isSearchOpen ? <X size={20} /> : <Search size={20} />}
-          </button>
-          <button onClick={() => navigate('/cart')} className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center relative transition-colors hover:bg-white/10">
-            <ShoppingBag size={20} />
-            <span className="absolute top-2 right-2 w-2 h-2 bg-primary rounded-full"></span>
-          </button>
-          <button onClick={() => navigate('/profile')} className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center transition-colors hover:bg-white/10">
-            <User size={20} />
-          </button>
-        </div>
-      </header>
-
+    <div className="px-6 pt-8 pb-8">
       {isSearchOpen && (
         <div className="mb-6 animate-in fade-in slide-in-from-top-2">
           <div className="relative">
